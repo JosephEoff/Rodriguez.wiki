@@ -7,6 +7,8 @@ Download files:
 * Rodriguez.exe (Windows)
 * Rodriguez.zip (macOS)
 
+Simply download the correct file and start it.
+
 If you would like to use Rodriguez from source, you will need to follow these steps:
 
 ### Required software:
