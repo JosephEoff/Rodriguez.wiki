@@ -1,6 +1,13 @@
-There is (as of 18 February 2021) no installer for the Rodriguez software.  You will have to install its dependencies by hand.  
+As of 27 May 2021, there is a binary release of Rodriguez available for download.
 
-If you would like to have an installer made or would like to help make an installer, please add a comment to the [existing issue on the Rodriguez Github page.](https://github.com/JosephEoff/Rodriguez/issues/1)
+[Binary releases are available on the Rodriguez "Releases" page of the repository.](https://github.com/JosephEoff/Rodriguez/releases) 
+
+Download files:
+* Rodriguez (Linux)
+* Rodriguez.exe (Windows)
+* Rodriguez.zip (macOS)
+
+If you would like to use Rodriguez from source, you will need to follow these steps:
 
 ### Required software:
 
